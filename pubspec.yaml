@@ -1,0 +1,72 @@
+name: fintech_app
+description: "A new Flutter project."
+publish_to: "none"
+version: 0.1.0
+
+environment:
+  sdk: ^3.9.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  #state management
+  flutter_riverpod: ^2.4.9
+
+  #networking
+  dio: ^5.3.2
+  retrofit: ^4.0.3
+
+  #local storage
+  flutter_secure_storage: ^9.0.0
+  shared_preferences: ^2.2.2
+  sqflite: ^2.3.0
+
+  #authentication & security
+  local_auth: ^2.1.6
+  crypto: ^3.0.3
+
+  #UI components
+  cupertino_icons: ^1.0.2
+  google_fonts: ^6.1.0
+  flutter_svg: ^2.0.9
+  cached_network_image: ^3.3.0
+
+  #utils
+  intl: ^0.18.1
+  uuid: ^4.1.0
+  logger: ^2.0.2+1
+  dartz: ^0.10.1
+
+  #navigation
+  go_router: ^12.1.1
+
+  #form validation
+  formz: ^0.6.1
+
+  #firebase
+  cloud_firestore: ^4.17.3
+  firebase_auth: ^4.19.3
+  firebase_storage: ^11.7.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  build_runner: ^2.4.7
+  retrofit_generator: ^8.0.4
+  json_annotation: ^4.8.1
+  json_serializable: ^6.7.1
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/icons/
+
+  fonts:
+    - family: CustomIcons
+      fonts:
+        - asset: assets/fonts/CustomIcons-Regular.ttf
+        - asset: assets/fonts/CustomIcons-Bold.ttf
